@@ -1,0 +1,28 @@
+{
+    
+    "objects": [
+        {"name": "Sofa 01", "path": "couch01", "id": 0, "type": "sofa"},
+        {"name": "Sofa 02", "path": "couch02", "id": 1, "type": "sofa"},
+        {"name": "Sofa 03", "path": "couch03", "id": 2, "type": "sofa"},
+        {"name": "Table 01", "path": "table01", "id": 3, "type": "table"},
+        {"name": "Table 02", "path": "table02", "id": 4, "type": "table"},
+        {"name": "Table 03", "path": "table03", "id": 5, "type": "table"},
+        {"name": "Table 04", "path": "table04", "id": 6, "type": "table"},
+        {"name": "Small Table", "path": "small_table01", "id": 7, "type": "table"},
+        {"name": "Chair 01", "path": "chair01", "id": 8, "type": "chair"},
+        {"name": "Chair 02", "path": "chair02", "id": 9, "type": "chair"},
+        {"name": "Chair 03", "path": "chair03", "id": 10, "type": "chair"},
+        {"name": "Arm Chair 01", "path": "armchair01", "id": 11, "type": "chair"},
+        {"name": "Arm Chair 02", "path": "armchair02", "id": 12, "type": "chair"},
+        {"name": "Arm Chair 03", "path": "armchair03", "id": 13, "type": "chair"}
+    ],
+    
+    "categories": [
+        {
+            "id": 0,
+            "name":  "Living Room Furniture", 
+            "thumb": "./assets/images/furniture/couch01.jpg",
+            "objects": [0,1,2,3,4,5,6,7,8,9,10,11,12,13]
+        }
+    ]
+}
